@@ -1,0 +1,340 @@
+{
+  "snake_bite": [
+    {
+      "step_en": "Keep the person calm and still to slow the spread of venom.",
+      "step_kn": "ವಿಷ ಹರಡುವಿಕೆಯನ್ನು ನಿಧಾನಗೊಳಿಸಲು ವ್ಯಕ್ತಿಯನ್ನು ಶಾಂತವಾಗಿಟ್ಟು ಸ್ಥಿರವಾಗಿರಿಸಿ.",
+      "do_en": "Keep the bitten area below heart level",
+      "do_kn": "ಕಚ್ಚಿದ ಭಾಗವನ್ನು ಹೃದಯದ ಮಟ್ಟಕ್ಕಿಂತ ಕೆಳಗೆ ಇರಿಸಿ",
+      "dont_en": "Do not panic or move",
+      "dont_kn": "ಭಯಪಡಬೇಡಿ ಅಥವಾ ಚಲಿಸಬೇಡಿ"
+    },
+    {
+      "step_en": "Remove tight clothing or jewelry near the bite area.",
+      "step_kn": "ಕಚ್ಚಿದ ಭಾಗದ ಸುತ್ತಲಿನ ಬಿಗಿಯಾದ ಬಟ್ಟೆ ಅಥವಾ ಆಭರಣಗಳನ್ನು ತೆಗೆದುಹಾಕಿ.",
+      "do_en": "Loosen clothing",
+      "do_kn": "ಬಟ್ಟೆಯನ್ನು ಸಡಿಲಗೊಳಿಸಿ",
+      "dont_en": "Do not cut or suck the wound",
+      "dont_kn": "ಗಾಯವನ್ನು ಕತ್ತರಿಸಬೇಡಿ ಅಥವಾ ಹೀರಬೇಡಿ"
+    },
+    {
+      "step_en": "Seek immediate medical help.",
+      "step_kn": "ತಕ್ಷಣ ವೈದ್ಯಕೀಯ ಸಹಾಯ ಪಡೆಯಿರಿ.",
+      "do_en": "Call ambulance",
+      "do_kn": "ಆಂಬುಲೆನ್ಸ್ ಕರೆ ಮಾಡಿ",
+      "dont_en": "Do not use home remedies",
+      "dont_kn": "ಮನೆಮದ್ದು ಬಳಸಬೇಡಿ"
+    }
+  ],
+  "burn": [
+    {
+      "step_en": "Cool the burn under running water for at least 10 minutes.",
+      "step_kn": "ಬರ್ನ್ ಅನ್ನು ಕನಿಷ್ಠ 10 ನಿಮಿಷಗಳ ಕಾಲ ಹರಿಯುವ ನೀರಿನಲ್ಲಿ ತಂಪಾಗಿಸಿ.",
+      "do_en": "Use cool running water",
+      "do_kn": "ತಂಪಾದ ಹರಿಯುವ ನೀರನ್ನು ಬಳಸಿ",
+      "dont_en": "Do not use ice",
+      "dont_kn": "ಐಸ್ ಬಳಸಬೇಡಿ"
+    },
+    {
+      "step_en": "Remove tight items like rings or clothing near the burn.",
+      "step_kn": "ಬರ್ನ್ ಬಳಿ ಬಿಗಿಯಾದ ವಸ್ತುಗಳನ್ನು ತೆಗೆದುಹಾಕಿ.",
+      "do_en": "Remove gently",
+      "do_kn": "ಸಾವಧಾನವಾಗಿ ತೆಗೆದುಹಾಕಿ",
+      "dont_en": "Do not pull stuck clothing",
+      "dont_kn": "ಅಂಟಿಕೊಂಡ ಬಟ್ಟೆ ಎಳೆಯಬೇಡಿ"
+    },
+    {
+      "step_en": "Cover the burn with a clean cloth or sterile dressing.",
+      "step_kn": "ಶುದ್ಧ ಬಟ್ಟೆ ಅಥವಾ ಡ್ರೆಸ್ಸಿಂಗ್ ಬಳಸಿ ಮುಚ್ಚಿ.",
+      "do_en": "Use sterile cloth",
+      "do_kn": "ಶುದ್ಧ ಬಟ್ಟೆ ಬಳಸಿ",
+      "dont_en": "Do not apply oil or toothpaste",
+      "dont_kn": "ಎಣ್ಣೆ ಅಥವಾ ಟೂತ್‌ಪೇಸ್ಟ್ ಬಳಸದಿರಿ"
+    }
+  ],
+  "choking": [
+    {
+      "step_en": "Ask the person to cough forcefully.",
+      "step_kn": "ವ್ಯಕ್ತಿಯನ್ನು ಬಲವಾಗಿ ಕೆಮ್ಮಲು ಕೇಳಿ.",
+      "do_en": "Encourage coughing",
+      "do_kn": "ಕೆಮ್ಮಲು ಉತ್ತೇಜಿಸಿ",
+      "dont_en": "Do not give water",
+      "dont_kn": "ನೀರು ಕೊಡಬೇಡಿ"
+    },
+    {
+      "step_en": "Give 5 back blows between the shoulder blades.",
+      "step_kn": "ಭುಜಗಳ ನಡುವೆ 5 ಬಾರಿ ಹೊಡೆತ ನೀಡಿ.",
+      "do_en": "Use firm blows",
+      "do_kn": "ದೃಢವಾಗಿ ಹೊಡೆತ ನೀಡಿ",
+      "dont_en": "Do not hit randomly",
+      "dont_kn": "ಯಾದೃಚ್ಛಿಕವಾಗಿ ಹೊಡೆಯಬೇಡಿ"
+    },
+    {
+      "step_en": "Perform abdominal thrusts if needed.",
+      "step_kn": "ಅವಶ್ಯಕವಾದರೆ ಹೊಟ್ಟೆ ಒತ್ತುವಿಕೆ ಮಾಡಿ.",
+      "do_en": "Apply inward thrust",
+      "do_kn": "ಒಳಕ್ಕೆ ಒತ್ತಿರಿ",
+      "dont_en": "Do not delay action",
+      "dont_kn": "ವಿಳಂಬ ಮಾಡಬೇಡಿ"
+    }
+  ],
+  "heart_attack": [
+    {
+      "step_en": "Call emergency services immediately.",
+      "step_kn": "ತಕ್ಷಣ ತುರ್ತು ಸೇವೆಗಳಿಗೆ ಕರೆ ಮಾಡಿ.",
+      "do_en": "Act quickly",
+      "do_kn": "ವೇಗವಾಗಿ ಕಾರ್ಯನಿರ್ವಹಿಸಿ",
+      "dont_en": "Do not ignore symptoms",
+      "dont_kn": "ಲಕ್ಷಣಗಳನ್ನು ನಿರ್ಲಕ್ಷಿಸಬೇಡಿ"
+    },
+    {
+      "step_en": "Make the person sit in a comfortable position.",
+      "step_kn": "ವ್ಯಕ್ತಿಯನ್ನು ಆರಾಮದಾಯಕವಾಗಿ ಕುಳ್ಳಿರಿಸಿ.",
+      "do_en": "Keep them calm",
+      "do_kn": "ಅವರನ್ನು ಶಾಂತವಾಗಿಡಿ",
+      "dont_en": "Do not let them walk",
+      "dont_kn": "ನಡೆಯಲು ಬಿಡಬೇಡಿ"
+    },
+    {
+      "step_en": "Give aspirin if available and not allergic.",
+      "step_kn": "ಲಭ್ಯವಿದ್ದರೆ ಮತ್ತು ಅಲರ್ಜಿಯಿಲ್ಲದಿದ್ದರೆ ಆಸ್ಪಿರಿನ್ ನೀಡಿ.",
+      "do_en": "Follow medical advice",
+      "do_kn": "ವೈದ್ಯರ ಸಲಹೆ ಅನುಸರಿಸಿ",
+      "dont_en": "Do not give unknown medicines",
+      "dont_kn": "ಅಪರಿಚಿತ ಔಷಧಿ ಕೊಡಬೇಡಿ"
+    }
+  ],
+  "electric_shock": [
+    {
+      "step_en": "Turn off the power source immediately.",
+      "step_kn": "ವಿದ್ಯುತ್ ಮೂಲವನ್ನು ತಕ್ಷಣ ಆಫ್ ಮಾಡಿ.",
+      "do_en": "Switch off main supply",
+      "do_kn": "ಮೇನ್ ಸ್ವಿಚ್ ಆಫ್ ಮಾಡಿ",
+      "dont_en": "Do not touch the person directly",
+      "dont_kn": "ನೇರವಾಗಿ ಮುಟ್ಟಬೇಡಿ"
+    },
+    {
+      "step_en": "Use a dry object to separate the person from the source.",
+      "step_kn": "ಒಣ ವಸ್ತುವಿನಿಂದ ವ್ಯಕ್ತಿಯನ್ನು ದೂರ ಮಾಡಿ.",
+      "do_en": "Use wood or plastic",
+      "do_kn": "ಮರ ಅಥವಾ ಪ್ಲಾಸ್ಟಿಕ್ ಬಳಸಿ",
+      "dont_en": "Do not use metal",
+      "dont_kn": "ಲೋಹ ಬಳಸಬೇಡಿ"
+    },
+    {
+      "step_en": "Check breathing and call emergency help.",
+      "step_kn": "ಉಸಿರಾಟ ಪರಿಶೀಲಿಸಿ ಮತ್ತು ಸಹಾಯ ಕರೆ ಮಾಡಿ.",
+      "do_en": "Call ambulance",
+      "do_kn": "ಆಂಬುಲೆನ್ಸ್ ಕರೆ ಮಾಡಿ",
+      "dont_en": "Do not delay",
+      "dont_kn": "ವಿಳಂಬ ಮಾಡಬೇಡಿ"
+    }
+  ],
+  "drowning": [
+    {
+      "step_en": "Remove the person from water safely.",
+      "step_kn": "ವ್ಯಕ್ತಿಯನ್ನು ಸುರಕ್ಷಿತವಾಗಿ ನೀರಿನಿಂದ ಹೊರತೆಗೆದು.",
+      "do_en": "Ensure your safety",
+      "do_kn": "ನಿಮ್ಮ ಸುರಕ್ಷತೆ ಖಚಿತಪಡಿಸಿ",
+      "dont_en": "Do not jump blindly",
+      "dont_kn": "ಯೋಚನೆ ಇಲ್ಲದೆ ಜಿಗಿಯಬೇಡಿ"
+    },
+    {
+      "step_en": "Check breathing and pulse.",
+      "step_kn": "ಉಸಿರಾಟ ಮತ್ತು ನಾಡಿ ಪರಿಶೀಲಿಸಿ.",
+      "do_en": "Start CPR if needed",
+      "do_kn": "ಅವಶ್ಯಕವಾದರೆ CPR ಪ್ರಾರಂಭಿಸಿ",
+      "dont_en": "Do not delay CPR",
+      "dont_kn": "CPR ವಿಳಂಬ ಮಾಡಬೇಡಿ"
+    },
+    {
+      "step_en": "Keep the person warm and seek help.",
+      "step_kn": "ವ್ಯಕ್ತಿಯನ್ನು ಬಿಸಿ ಇಟ್ಟು ಸಹಾಯ ಪಡೆಯಿರಿ.",
+      "do_en": "Cover with blanket",
+      "do_kn": "ಹಾಸಿಗೆ ಬಳಸಿ",
+      "dont_en": "Do not leave alone",
+      "dont_kn": "ಒಬ್ಬರನ್ನಾಗಿ ಬಿಡಬೇಡಿ"
+    }
+  ],
+  "poisoning": [
+    {
+      "step_en": "Identify the substance consumed.",
+      "step_kn": "ತಿಂದಿರುವ ವಿಷವನ್ನು ಗುರುತಿಸಿ.",
+      "do_en": "Check labels",
+      "do_kn": "ಲೇಬಲ್ ಪರಿಶೀಲಿಸಿ",
+      "dont_en": "Do not guess",
+      "dont_kn": "ಅಂದಾಜು ಮಾಡಬೇಡಿ"
+    },
+    {
+      "step_en": "Call poison control or emergency services.",
+      "step_kn": "ವಿಷ ನಿಯಂತ್ರಣ ಅಥವಾ ತುರ್ತು ಸೇವೆಗೆ ಕರೆ ಮಾಡಿ.",
+      "do_en": "Act quickly",
+      "do_kn": "ವೇಗವಾಗಿ ಕಾರ್ಯನಿರ್ವಹಿಸಿ",
+      "dont_en": "Do not delay",
+      "dont_kn": "ವಿಳಂಬ ಮಾಡಬೇಡಿ"
+    },
+    {
+      "step_en": "Do not induce vomiting unless advised.",
+      "step_kn": "ಸಲಹೆ ಇಲ್ಲದೆ ಓಕರಿಸಬೇಡಿ.",
+      "do_en": "Follow instructions",
+      "do_kn": "ಸಲಹೆ ಅನುಸರಿಸಿ",
+      "dont_en": "Do not force vomiting",
+      "dont_kn": "ಬಲವಂತವಾಗಿ ಓಕರಿಸಬೇಡಿ"
+    }
+  ],
+  "bleeding": [
+    {
+      "step_en": "Apply firm pressure to the wound.",
+      "step_kn": "ಗಾಯದ ಮೇಲೆ ದೃಢ ಒತ್ತಡ ಹಾಕಿ.",
+      "do_en": "Use clean cloth",
+      "do_kn": "ಶುದ್ಧ ಬಟ್ಟೆ ಬಳಸಿ",
+      "dont_en": "Do not leave wound open",
+      "dont_kn": "ಗಾಯವನ್ನು ತೆರೆದಿಡಬೇಡಿ"
+    },
+    {
+      "step_en": "Elevate the injured area if possible.",
+      "step_kn": "ಗಾಯಗೊಂಡ ಭಾಗವನ್ನು ಎತ್ತಿ ಹಿಡಿಯಿರಿ.",
+      "do_en": "Keep above heart level",
+      "do_kn": "ಹೃದಯದ ಮೇಲಿರಿಸಿ",
+      "dont_en": "Do not move excessively",
+      "dont_kn": "ಹೆಚ್ಚು ಚಲಿಸಬೇಡಿ"
+    },
+    {
+      "step_en": "Seek medical help if bleeding continues.",
+      "step_kn": "ರಕ್ತಸ್ರಾವ ಮುಂದುವರೆದರೆ ವೈದ್ಯಕೀಯ ಸಹಾಯ ಪಡೆಯಿರಿ.",
+      "do_en": "Call doctor",
+      "do_kn": "ವೈದ್ಯರಿಗೆ ಕರೆ ಮಾಡಿ",
+      "dont_en": "Do not ignore heavy bleeding",
+      "dont_kn": "ಭಾರಿ ರಕ್ತಸ್ರಾವವನ್ನು ನಿರ್ಲಕ್ಷಿಸಬೇಡಿ"
+    }
+  ],
+  "nosebleed": [
+    {
+      "step_en": "Sit upright and lean forward.",
+      "step_kn": "ನೆಟ್ಟಗೆ ಕುಳಿತು ಮುಂದೆ ವಾಲಿ.",
+      "do_en": "Keep head forward",
+      "do_kn": "ತಲೆ ಮುಂದೆ ಇಡಿ",
+      "dont_en": "Do not tilt back",
+      "dont_kn": "ಹಿಂದೆ ತಿರುಗಿಸಬೇಡಿ"
+    },
+    {
+      "step_en": "Pinch the nose for 10 minutes.",
+      "step_kn": "ಮೂಗನ್ನು 10 ನಿಮಿಷ ಒತ್ತಿ ಹಿಡಿಯಿರಿ.",
+      "do_en": "Apply steady pressure",
+      "do_kn": "ಸ್ಥಿರ ಒತ್ತಡ ಹಾಕಿ",
+      "dont_en": "Do not release early",
+      "dont_kn": "ಬೇಗ ಬಿಡಬೇಡಿ"
+    },
+    {
+      "step_en": "Seek help if bleeding continues.",
+      "step_kn": "ರಕ್ತಸ್ರಾವ ಮುಂದುವರೆದರೆ ಸಹಾಯ ಪಡೆಯಿರಿ.",
+      "do_en": "Visit doctor",
+      "do_kn": "ವೈದ್ಯರನ್ನು ಭೇಟಿ ಮಾಡಿ",
+      "dont_en": "Do not ignore",
+      "dont_kn": "ನಿರ್ಲಕ್ಷಿಸಬೇಡಿ"
+    }
+  ],
+  "fainting": [
+    {
+      "step_en": "Lay the person flat on their back.",
+      "step_kn": "ವ್ಯಕ್ತಿಯನ್ನು ಬೆನ್ನಿನ ಮೇಲೆ ಮಲಗಿಸಿ.",
+      "do_en": "Keep flat",
+      "do_kn": "ನೆಟ್ಟಗೆ ಮಲಗಿಸಿ",
+      "dont_en": "Do not shake",
+      "dont_kn": "ಕುಲುಕಬೇಡಿ"
+    },
+    {
+      "step_en": "Raise their legs slightly.",
+      "step_kn": "ಕಾಲುಗಳನ್ನು ಸ್ವಲ್ಪ ಎತ್ತಿ.",
+      "do_en": "Improve blood flow",
+      "do_kn": "ರಕ್ತಪ್ರವಾಹ ಹೆಚ್ಚಿಸಿ",
+      "dont_en": "Do not crowd",
+      "dont_kn": "ಜನರನ್ನು ಸೇರ್ಪಡಿಸಬೇಡಿ"
+    },
+    {
+      "step_en": "Loosen tight clothing.",
+      "step_kn": "ಬಿಗಿಯಾದ ಬಟ್ಟೆಯನ್ನು ಸಡಿಲಗೊಳಿಸಿ.",
+      "do_en": "Allow breathing",
+      "do_kn": "ಉಸಿರಾಟಕ್ಕೆ ಅವಕಾಶ ನೀಡಿ",
+      "dont_en": "Do not give food immediately",
+      "dont_kn": "ತಕ್ಷಣ ಆಹಾರ ಕೊಡಬೇಡಿ"
+    }
+  ],
+  "heatstroke": [
+    {
+      "step_en": "Move the person to a cool place.",
+      "step_kn": "ತಂಪಾದ ಸ್ಥಳಕ್ಕೆ ಕರೆದೊಯ್ಯಿ.",
+      "do_en": "Stay in shade",
+      "do_kn": "ನೆರಳಿನಲ್ಲಿ ಇಡಿ",
+      "dont_en": "Do not stay in sun",
+      "dont_kn": "ಸೂರ್ಯದಲ್ಲಿ ಇರಬೇಡಿ"
+    },
+    {
+      "step_en": "Cool the body with water or cloth.",
+      "step_kn": "ನೀರಿನಿಂದ ಅಥವಾ ಬಟ್ಟೆಯಿಂದ ತಂಪಾಗಿಸಿ.",
+      "do_en": "Use wet cloth",
+      "do_kn": "ಒದ್ದೆಯಾದ ಬಟ್ಟೆ ಬಳಸಿ",
+      "dont_en": "Do not use ice directly",
+      "dont_kn": "ಐಸ್ ನೇರವಾಗಿ ಬಳಸದಿರಿ"
+    },
+    {
+      "step_en": "Give fluids if conscious.",
+      "step_kn": "ಜಾಗೃತವಾಗಿದ್ದರೆ ದ್ರವ ನೀಡಿ.",
+      "do_en": "Give water",
+      "do_kn": "ನೀರು ನೀಡಿ",
+      "dont_en": "Do not force",
+      "dont_kn": "ಬಲವಂತ ಮಾಡಬೇಡಿ"
+    }
+  ],
+  "hypothermia": [
+    {
+      "step_en": "Move to a warm place.",
+      "step_kn": "ಬಿಸಿ ಸ್ಥಳಕ್ಕೆ ಕರೆದೊಯ್ಯಿ.",
+      "do_en": "Stay indoors",
+      "do_kn": "ಒಳಗೆ ಇಡಿ",
+      "dont_en": "Do not stay outside",
+      "dont_kn": "ಹೊರಗೆ ಇರಬೇಡಿ"
+    },
+    {
+      "step_en": "Wrap with blankets.",
+      "step_kn": "ಹಾಸಿಗೆಗಳಿಂದ ಹೊದಿಸಿ.",
+      "do_en": "Use warm clothing",
+      "do_kn": "ಬಿಸಿ ಬಟ್ಟೆ ಬಳಸಿ",
+      "dont_en": "Do not use direct heat",
+      "dont_kn": "ನೇರ ಬಿಸಿ ಕೊಡಬೇಡಿ"
+    },
+    {
+      "step_en": "Give warm drinks if conscious.",
+      "step_kn": "ಜಾಗೃತವಾಗಿದ್ದರೆ ಬಿಸಿ ಪಾನೀಯ ನೀಡಿ.",
+      "do_en": "Give warm fluids",
+      "do_kn": "ಬಿಸಿ ದ್ರವ ನೀಡಿ",
+      "dont_en": "Do not give alcohol",
+      "dont_kn": "ಮದ್ಯ ಕೊಡಬೇಡಿ"
+    }
+  ],
+  "seizure": [
+    {
+      "step_en": "Protect the person from injury.",
+      "step_kn": "ಗಾಯದಿಂದ ರಕ್ಷಿಸಿ.",
+      "do_en": "Clear surroundings",
+      "do_kn": "ಪರಿಸರ ತೆರವುಗೊಳಿಸಿ",
+      "dont_en": "Do not restrain",
+      "dont_kn": "ಹಿಡಿಯಬೇಡಿ"
+    },
+    {
+      "step_en": "Place something soft under the head.",
+      "step_kn": "ತಲೆಯ ಕೆಳಗೆ ಮೃದುವಾದ ವಸ್ತು ಇಡಿ.",
+      "do_en": "Protect head",
+      "do_kn": "ತಲೆಯನ್ನು ರಕ್ಷಿಸಿ",
+      "dont_en": "Do not force mouth open",
+      "dont_kn": "ಬಾಯಿ ತೆರೆಯಲು ಬಲವಂತ ಮಾಡಬೇಡಿ"
+    },
+    {
+      "step_en": "Turn person to side after seizure.",
+      "step_kn": "ಸೀಜರ್ ನಂತರ ಬದಿಗೆ ತಿರುಗಿಸಿ.",
+      "do_en": "Allow breathing",
+      "do_kn": "ಉಸಿರಾಟಕ್ಕೆ ಅವಕಾಶ ನೀಡಿ",
+      "dont_en": "Do not leave alone",
+      "dont_kn": "ಒಬ್ಬರನ್ನಾಗಿ ಬಿಡಬೇಡಿ"
+    }
+  ]
+}
